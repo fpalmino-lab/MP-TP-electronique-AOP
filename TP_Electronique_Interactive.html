@@ -114,10 +114,14 @@ table.ctl td:first-child{font-family:inherit;white-space:normal}
 @media(max-height:560px){.schem-sticky{position:static}}
 .xybtn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
 a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
+footer.sign{text-align:center;font-size:0.7em;color:var(--dim);padding:4px 8px 14px}
 @media print{
   body{background:#fff;color:#000}
   header,.stepbar,.noprint{display:none!important}
   main{max-width:none;padding:0}
+  /* mention répétée en bas de chaque page imprimée */
+  body{display:table;width:100%}main{display:table-row-group}
+  footer.sign{display:table-footer-group;break-inside:avoid;color:#777;font-size:8pt;print-color-adjust:exact;-webkit-print-color-adjust:exact}
   .card{background:#fff;border:1px solid #999;break-inside:avoid}
   .card-head{border-color:#999}.card-head h2{color:#000}
   .tp2-note,.tp2-note b,table.ctl th,table.ctl td,.ctl-grid label{color:#000}
@@ -216,6 +220,7 @@ a.pbtn{display:inline-flex;align-items:center;text-decoration:none}
  </div>
  </div>
 </main>
+<footer class="sign">Palmino F. · IUT NFC Dpt Mesures Physiques</footer>
 
 <script>
 'use strict';
